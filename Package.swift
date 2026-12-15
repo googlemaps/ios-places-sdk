@@ -25,8 +25,8 @@ let package = Package(
   targets: [
     .binaryTarget(
       name: "GooglePlaces",
-      url: "https://dl.google.com/geosdk/swiftpm/11.4.1/GooglePlaces_3p.xcframework.zip",
-      checksum: "7a28882bf3eeeade2d4d2511f3c1c77f022a1917f10b9748bfdf70b9aec44cf1"
+      url: "https://dl.google.com/geosdk/swiftpm/11.5.0/GooglePlaces_3p.xcframework.zip",
+      checksum: "6a1f20107c589fb1177436abc9dea043c6f60d5739451b8cd0128448d548447d"
     ),
     .target(
       name: "GooglePlacesTarget",
@@ -48,8 +48,8 @@ let package = Package(
     ),
     .binaryTarget(
       name: "GooglePlacesSwift",
-      url: "https://dl.google.com/geosdk/swiftpm/11.4.1/google_places_swift.xcframework.zip",
-      checksum: "f89b7cf624119ef519d0aabca85afd9f263e773c423f9c40bfa67675940740bb"
+      url: "https://dl.google.com/geosdk/swiftpm/11.5.0/google_places_swift.xcframework.zip",
+      checksum: "87a26a2100e5ff748d2dbbd50ac09de33e7700b103d49f8c06b4a68873be285a"
     ),
     .target(
       name: "GooglePlacesSwiftTarget",
